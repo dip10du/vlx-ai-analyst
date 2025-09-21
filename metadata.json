@@ -1,0 +1,5 @@
+{
+  "name": "VLX AI Analyst",
+  "description": "An AI-powered platform to automate the startup curation process. It features a submission interface for startups and a review dashboard for investors, leveraging simulated AI for analysis and rating.",
+  "requestFramePermissions": []
+}
